@@ -1,6 +1,9 @@
 # Практическая работа 9
 
+
 ## Запуск программ
+
+Github: `https://github.com/eduAndreyYkms/practical9`
 
 Скомпилированные программы оканчиваются на `...OUT.c`
 
